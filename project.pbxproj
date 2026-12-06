@@ -1,0 +1,125 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		A1B2C3D4E5F60001 /* TikDownApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60011 /* TikDownApp.swift */; };
+		A1B2C3D4E5F60002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60012 /* ContentView.swift */; };
+		A1B2C3D4E5F60003 /* TikWMService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60013 /* TikWMService.swift */; };
+		A1B2C3D4E5F60004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60014 /* Assets.xcassets */; };
+		A1B2C3D4E5F60010 /* TikDown.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TikDown.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F60011 /* TikDownApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TikDownApp.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60013 /* TikWMService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TikWMService.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D4E5F60015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1B2C3D4E5F60020 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1B2C3D4E5F60021 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				A1B2C3D4E5F60001 /* TikDownApp.swift in Sources */,
+				A1B2C3D4E5F60002 /* ContentView.swift in Sources */,
+				A1B2C3D4E5F60003 /* TikWMService.swift in Sources */,
+			); runOnlyForDeploymentPostprocessing = 0; };
+		A1B2C3D4E5F60022 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+				A1B2C3D4E5F60004 /* Assets.xcassets in Resources */,
+			); runOnlyForDeploymentPostprocessing = 0; };
+		A1B2C3D4E5F60030 /* TikDown */ = {isa = PBXGroup; children = (
+				A1B2C3D4E5F60031 /* TikDown */,
+				A1B2C3D4E5F60032 /* Products */,
+			); sourceTree = "<group>"; };
+		A1B2C3D4E5F60031 /* TikDown */ = {isa = PBXGroup; children = (
+				A1B2C3D4E5F60011 /* TikDownApp.swift */,
+				A1B2C3D4E5F60012 /* ContentView.swift */,
+				A1B2C3D4E5F60013 /* TikWMService.swift */,
+				A1B2C3D4E5F60014 /* Assets.xcassets */,
+				A1B2C3D4E5F60015 /* Info.plist */,
+			); path = TikDown; sourceTree = "<group>"; };
+		A1B2C3D4E5F60032 /* Products */ = {isa = PBXGroup; children = (
+				A1B2C3D4E5F60010 /* TikDown.app */,
+			); sourceTree = "<group>"; };
+		A1B2C3D4E5F60040 /* TikDown */ = {isa = PBXNativeTarget; buildConfigurationList = A1B2C3D4E5F60051 /* Build configuration list for PBXNativeTarget "TikDown" */; buildPhases = (
+				A1B2C3D4E5F60021 /* Sources */,
+				A1B2C3D4E5F60020 /* Frameworks */,
+				A1B2C3D4E5F60022 /* Resources */,
+			); buildRules = (); dependencies = (); name = TikDown; productName = TikDown; productReference = A1B2C3D4E5F60010 /* TikDown.app */; productType = "com.apple.product-type.application"; };
+		A1B2C3D4E5F60041 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {A1B2C3D4E5F60040 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = A1B2C3D4E5F60050 /* Build configuration list for PBXProject "TikDown" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = vi; hasScannedForEncodings = 0; knownRegions = (en, vi, Base, ); mainGroup = A1B2C3D4E5F60030; productRefGroup = A1B2C3D4E5F60032 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (A1B2C3D4E5F60040 /* TikDown */, ); };
+		A1B2C3D4E5F60060 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFS = vi;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			}; name = Debug; };
+		A1B2C3D4E5F60061 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFS = vi;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+			}; name = Release; };
+		A1B2C3D4E5F60062 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TikDown/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.hoang.tikdown;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_IDENTITY = "-";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			}; name = Debug; };
+		A1B2C3D4E5F60063 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TikDown/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.hoang.tikdown;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_IDENTITY = "-";
+			}; name = Release; };
+		A1B2C3D4E5F60050 /* Build configuration list for PBXProject "TikDown" */ = {isa = XCConfigurationList; buildConfigurations = (
+				A1B2C3D4E5F60060 /* Debug */,
+				A1B2C3D4E5F60061 /* Release */,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1B2C3D4E5F60051 /* Build configuration list for PBXNativeTarget "TikDown" */ = {isa = XCConfigurationList; buildConfigurations = (
+				A1B2C3D4E5F60062 /* Debug */,
+				A1B2C3D4E5F60063 /* Release */,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = A1B2C3D4E5F60041 /* Project object */;
+}
